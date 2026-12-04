@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Personal Daily Planner, Post-Exam Sprint, To-Do List, and Goal Tracker for Shaurya Pande (B.Tech IT, Bharati Vidyapeeth Pune).">
+  <title>Daily Planner & Goal Tracker — Shaurya Pande</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2338BDF8' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23F8FAFC'%3ESP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Shaurya Pande Home">
+        <span class="brand-mark" aria-hidden="true">&lt;SP/&gt;</span>
+        <span class="brand-name">shauryapande</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="index.html">Portfolio</a>
+        <a href="#daily-routine">Daily Planner</a>
+        <a href="#todo-section">To-Do List</a>
+        <a href="#sprint-section">Dec 16 Sprint</a>
+        <a href="#goals-section">Goal Tracker</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Toggle Dark/Light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile navigation" hidden>
+      <a href="index.html">Portfolio</a>
+      <a href="#daily-routine">Daily Planner</a>
+      <a href="#todo-section">To-Do List</a>
+      <a href="#sprint-section">Dec 16 Sprint</a>
+      <a href="#goals-section">Goal Tracker</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Command Center Hero -->
+    <section class="section planner-hero">
+      <div class="container">
+        <div class="planner-hero-top">
+          <div>
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="exam-countdown-badge">Exam Window: Until Dec 16, 2026</span>
+            </div>
+            <h1 class="hero-title planner-title">
+              Daily <span class="text-gradient">Planner</span> &amp; Goal Tracker
+            </h1>
+            <p class="hero-subtitle">
+              Your personal execution hub for B.Tech IT (BVUCOEP Pune) — balancing semester exams, the Dec 16–22 post-exam sprint (3.5 hrs/day), local LLM setup (RTX 4050), DSA, and first-rupee earning goals. Saved locally in your browser.
+            </p>
+          </div>
+
+          <div class="planner-backup-actions">
+            <button id="export-data-btn" type="button" class="btn btn-secondary btn-sm">Export JSON Backup</button>
+            <label class="btn btn-ghost btn-sm import-label" for="import-data-input">
+              Import Backup
+              <input id="import-data-input" type="file" accept="application/json" hidden>
+            </label>
+          </div>
+        </div>
+
+        <!-- Live Overview Metrics -->
+        <div class="kpi-grid">
+          <article class="card kpi-card">
+            <span class="kpi-label">Today's Blocks</span>
+            <strong id="kpi-routine" class="kpi-value">0 / 4</strong>
+            <span id="kpi-routine-sub" class="kpi-sub">0.0 hrs completed today</span>
+          </article>
+
+          <article class="card kpi-card">
+            <span class="kpi-label">Active To-Dos</span>
+            <strong id="kpi-todo" class="kpi-value">0 / 0</strong>
+            <span id="kpi-todo-sub" class="kpi-sub">0% completed</span>
+          </article>
+
+          <article class="card kpi-card">
+            <span class="kpi-label">Dec 16–22 Sprint</span>
+            <strong id="kpi-sprint" class="kpi-value">0 / 21</strong>
+            <span id="kpi-sprint-sub" class="kpi-sub">0.0 / 24.5 hrs logged</span>
+          </article>
+
+          <article class="card kpi-card">
+            <span class="kpi-label">Goal Milestones</span>
+            <strong id="kpi-goals" class="kpi-value">0%</strong>
+            <span id="kpi-goals-sub" class="kpi-sub">0 / 0 milestones hit</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Daily Routine Planner -->
+    <section id="daily-routine" class="section planner-section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-eyebrow">01 / Daily Schedule</span>
+            <h2 class="section-title">Daily Time-Block Planner</h2>
+            <p class="section-desc" id="today-date-label">Today's plan</p>
+          </div>
+
+          <div class="planner-controls-row">
+            <div class="filter-group" role="group" aria-label="Schedule mode">
+              <button id="mode-exam-btn" class="filter-btn" type="button" data-mode="exam">Exam Mode (Exams + 45m)</button>
+              <button id="mode-builder-btn" class="filter-btn active" type="button" data-mode="builder">Builder Mode (3.5 hrs/day)</button>
+            </div>
+            <button id="reset-day-btn" type="button" class="btn btn-ghost btn-sm">New Day Reset</button>
+          </div>
+        </div>
+
+        <div id="routine-grid" class="routine-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2. To-Do List -->
+    <section id="todo-section" class="section planner-section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-eyebrow">02 / Action Queue</span>
+            <h2 class="section-title">To-Do List</h2>
+            <p class="section-desc">Track daily tasks across college, coding, CLI/LLM setup, hackathons, and outreach.</p>
+          </div>
+
+          <div class="planner-controls-row">
+            <button id="clear-done-todos-btn" type="button" class="btn btn-ghost btn-sm">Clear Completed</button>
+            <button id="restore-starter-todos-btn" type="button" class="btn btn-ghost btn-sm">Restore Starter Tasks</button>
+          </div>
+        </div>
+
+        <form id="todo-form" class="card todo-form">
+          <div class="todo-form-main">
+            <label class="sr-only" for="todo-input">Task description</label>
+            <input id="todo-input" type="text" placeholder="Add a task (e.g., Solve 2 Java array problems on LeetCode)..." required maxlength="180">
+          </div>
+
+          <div class="todo-form-meta">
+            <select id="todo-category" aria-label="Task category">
+              <option value="College & Exams">College &amp; Exams</option>
+              <option value="DSA & Coding">DSA &amp; Coding</option>
+              <option value="Projects & GitHub">Projects &amp; GitHub</option>
+              <option value="Local LLM & AI">Local LLM &amp; AI</option>
+              <option value="Earn & Outreach">Earn &amp; Outreach</option>
+            </select>
+
+            <select id="todo-priority" aria-label="Task priority">
+              <option value="high">High Priority</option>
+              <option value="medium" selected>Medium Priority</option>
+              <option value="low">Low Priority</option>
+            </select>
+
+            <select id="todo-hours" aria-label="Estimated hours">
+              <option value="0.5">0.5 hr</option>
+              <option value="1" selected>1.0 hr</option>
+              <option value="1.5">1.5 hrs</option>
+              <option value="2">2.0 hrs</option>
+            </select>
+
+            <input id="todo-due" type="date" aria-label="Due date">
+
+            <button type="submit" class="btn btn-primary btn-sm">Add Task</button>
+          </div>
+        </form>
+
+        <div class="todo-toolbar">
+          <div class="filter-group" role="group" aria-label="Filter to-do status">
+            <button class="filter-btn todo-status-btn active" type="button" data-status="all">All</button>
+            <button class="filter-btn todo-status-btn" type="button" data-status="active">Active</button>
+            <button class="filter-btn todo-status-btn" type="button" data-status="done">Completed</button>
+          </div>
+
+          <select id="todo-cat-filter" class="cat-select" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+            <option value="College & Exams">College &amp; Exams</option>
+            <option value="DSA & Coding">DSA &amp; Coding</option>
+            <option value="Projects & GitHub">Projects &amp; GitHub</option>
+            <option value="Local LLM & AI">Local LLM &amp; AI</option>
+            <option value="Earn & Outreach">Earn &amp; Outreach</option>
+          </select>
+        </div>
+
+        <div id="todo-list" class="todo-list"></div>
+      </div>
+    </section>
+
+    <!-- 3. Post-Exam 7-Day Sprint (Dec 16 - Dec 22, 2026) -->
+    <section id="sprint-section" class="section planner-section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-eyebrow">03 / Post-Exam Launchpad</span>
+            <h2 class="section-title">7-Day Execution Sprint (Dec 16 – Dec 22, 2026)</h2>
+            <p class="section-desc">
+              3.5 hrs/day sprint starting right after your semester exams conclude on Dec 16.
+            </p>
+          </div>
+
+          <button id="reset-sprint-btn" type="button" class="btn btn-ghost btn-sm">Reset Sprint</button>
+        </div>
+
+        <div class="card sprint-progress-card">
+          <div class="progress-meta">
+            <span id="sprint-progress-label">0 / 21 sprint tasks completed (0%)</span>
+            <span id="sprint-hours-label">0.0 / 24.5 hrs logged</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="sprint-progressbar">
+            <div class="progress-fill" id="sprint-progress-fill"></div>
+          </div>
+        </div>
+
+        <div id="sprint-grid" class="sprint-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Long-Term Goal Tracker -->
+    <section id="goals-section" class="section planner-section">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-eyebrow">04 / Roadmap Milestones</span>
+            <h2 class="section-title">Goal Tracker (Semester 1 → 2027)</h2>
+            <p class="section-desc">
+              Core pillars from your engineering roadmap: CGPA stability, GitHub ownership, Two-Engine DSA + Build track, local LLM lab, and early earning.
+            </p>
+          </div>
+
+          <button id="reset-goals-btn" type="button" class="btn btn-ghost btn-sm">Reset Milestones</button>
+        </div>
+
+        <form id="goal-form" class="card goal-add-form">
+          <input id="goal-title-input" type="text" placeholder="Add a personal milestone (e.g., Complete Kaggle Intro to ML micro-course)..." required maxlength="140">
+          <select id="goal-pillar-select" aria-label="Goal pillar">
+            <option value="academics">Academics &amp; College</option>
+            <option value="github">GitHub &amp; CLI</option>
+            <option value="llm">Local AI &amp; RTX 4050 Lab</option>
+            <option value="skills">Two-Engine (DSA + Track)</option>
+            <option value="earning">Hackathons, RA &amp; Earning</option>
+          </select>
+          <button type="submit" class="btn btn-primary btn-sm">Add Milestone</button>
+        </form>
+
+        <div id="goals-grid" class="goals-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Shaurya Pande • Personal Planner (`localStorage` persisted)</p>
+      <p class="footer-note"><a href="index.html">← Back to Portfolio</a> • <a href="#top">Top ↑</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="planner.js"></script>
+</body>
+</html>
