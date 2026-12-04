@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Shaurya Pande — 1st Year B.Tech IT Student at Bharati Vidyapeeth, Pune. Portfolio showcasing projects in Python, Java, C, and Web Development.">
+  <title>Shaurya Pande — B.Tech IT Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%2338BDF8' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23F8FAFC'%3ESP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Shaurya Pande Home">
+        <span class="brand-mark" aria-hidden="true">&lt;SP/&gt;</span>
+        <span class="brand-name">shauryapande</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#flashcard-lab">Live Demo</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch color theme" title="Toggle Dark/Light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Mobile navigation" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#flashcard-lab">Live Demo</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech IT • Bharati Vidyapeeth, Pune</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Shaurya Pande</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            First-year Information Technology undergraduate building foundational software in
+            <strong>Java</strong>, <strong>Python</strong>, and <strong>C</strong> — exploring CLI tooling,
+            open-source workflows, and practical AI systems.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://github.com/shauryapande" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <button type="button" class="btn btn-ghost copy-email-btn" data-email="shauryapandey267@gmail.com">
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <aside class="terminal-card reveal" aria-label="Developer profile terminal">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="terminal-tabs" role="tablist" aria-label="Profile views">
+              <button class="terminal-tab active" type="button" role="tab" aria-selected="true" data-tab="profile">profile.json</button>
+              <button class="terminal-tab" type="button" role="tab" aria-selected="false" data-tab="now">now.md</button>
+            </div>
+          </div>
+
+          <div class="terminal-body">
+            <div class="tab-panel active" id="tab-profile" role="tabpanel">
+<pre><code><span class="tok-punct">{</span>
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Shaurya Pande"</span>,
+  <span class="tok-key">"role"</span>: <span class="tok-str">"1st Year B.Tech IT Student"</span>,
+  <span class="tok-key">"university"</span>: <span class="tok-str">"Bharati Vidyapeeth, Pune"</span>,
+  <span class="tok-key">"core_languages"</span>: <span class="tok-punct">[</span><span class="tok-str">"Java"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"C"</span><span class="tok-punct">]</span>,
+  <span class="tok-key">"tools"</span>: <span class="tok-punct">[</span><span class="tok-str">"Git"</span>, <span class="tok-str">"VS Code"</span>, <span class="tok-str">"CLI / agy"</span><span class="tok-punct">]</span>,
+  <span class="tok-key">"exploring"</span>: <span class="tok-punct">[</span>
+    <span class="tok-str">"Open Source &amp; GitHub"</span>,
+    <span class="tok-str">"Kaggle &amp; ML Basics"</span>,
+    <span class="tok-str">"Local LLMs (RTX 4050)"</span>
+  <span class="tok-punct">]</span>,
+  <span class="tok-key">"open_to"</span>: <span class="tok-str">"Hackathons, Collabs &amp; Internships"</span>
+<span class="tok-punct">}</span></code></pre>
+            </div>
+
+            <div class="tab-panel" id="tab-now" role="tabpanel" hidden>
+              <div class="now-list">
+                <p class="now-heading"># Current Focus (2026)</p>
+                <ul>
+                  <li><span>01</span> Building fluency in Git, GitHub, and terminal-first workflows.</li>
+                  <li><span>02</span> Expanding Python GUI &amp; problem-solving projects into web tools.</li>
+                  <li><span>03</span> Preparing for upcoming hackathons, Kaggle starter competitions, and summer internships.</li>
+                  <li><span>04</span> Experimenting with lightweight local LLMs on 6 GB VRAM hardware.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About & Education -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">01 / Background</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-story reveal">
+            <h3>Learning by shipping real code</h3>
+            <p>
+              I'm a first-year B.Tech Information Technology student at
+              <strong>Bharati Vidyapeeth (Deemed to be University), Pune</strong>. My programming journey
+              started with core fundamentals in <strong>C</strong>, <strong>Java</strong>, and
+              <strong>Python</strong>, and I'm focused on turning classroom concepts into clean, usable software.
+            </p>
+            <p>
+              Right now, I'm leveling up my developer workflow—mastering Git and GitHub, building projects
+              via CLI-first workflows, exploring data science on Kaggle, and experimenting with running local
+              language models on my own hardware.
+            </p>
+          </article>
+
+          <div class="about-cards">
+            <article class="card info-card reveal">
+              <div class="info-badge">Education</div>
+              <h3>B.Tech — Information Technology</h3>
+              <p class="info-meta">Bharati Vidyapeeth, Pune • 1st Year</p>
+              <p class="info-desc">
+                Building core CS foundations in programming, data structures, problem solving, and software engineering practices.
+              </p>
+            </article>
+
+            <article class="card info-card reveal">
+              <div class="info-badge accent-emerald">Current Goals</div>
+              <h3>Hackathons, Open Source &amp; AI</h3>
+              <p class="info-meta">GitHub • Kaggle • Local LLMs</p>
+              <p class="info-desc">
+                Actively shipping beginner-to-intermediate repositories, collaborating on student builds, and preparing for competitive coding &amp; internships.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">02 / Toolkit</span>
+          <h2 class="section-title">Technical Stack</h2>
+          <p class="section-desc">
+            Technologies I write code in today and the ecosystem tools I use to build, version, and ship.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">{ }</div>
+            <h3>Core Languages</h3>
+            <p>Writing structured algorithms, desktop GUIs, and foundational web interfaces.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">&gt;_</div>
+            <h3>Tools &amp; Workflow</h3>
+            <p>Comfortable working across editors, terminals, and version control.</p>
+            <ul class="tag-list">
+              <li>Git &amp; GitHub</li>
+              <li>PowerShell / CLI</li>
+              <li>VS Code</li>
+              <li>Python Tkinter</li>
+              <li>Antigravity CLI (agy)</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">AI</div>
+            <h3>Exploring Next</h3>
+            <p>Areas I am actively studying and building hands-on experiments around.</p>
+            <ul class="tag-list">
+              <li>Kaggle &amp; Data Science</li>
+              <li>Local LLM Inference</li>
+              <li>GitHub Pages</li>
+              <li>APIs &amp; Backend Basics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-eyebrow">03 / Work</span>
+            <h2 class="section-title">Projects &amp; Repositories</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="python">Python</button>
+            <button class="filter-btn" type="button" data-filter="web">Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal" data-category="python">
+            <div class="project-top">
+              <span class="project-type">Desktop App • Python</span>
+              <a href="https://github.com/shauryapande/csConceptFlashcards" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="CS Concept Flashcards on GitHub">
+                GitHub ↗
+              </a>
+            </div>
+            <h3>CS Concept Flashcards</h3>
+            <p>
+              A sleek desktop study app built with Python and <code>tkinter</code> featuring a Slate Dark theme,
+              10 curated ICSE Class 10 Java &amp; CBSE Class 12 Python questions, looping card navigation, and instant answer toggles.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Tkinter GUI</li>
+              <li>Java &amp; Python Q&amp;A</li>
+            </ul>
+            <div class="project-actions">
+              <a href="#flashcard-lab" class="btn btn-sm btn-primary">Try Interactive Web Port</a>
+              <a href="https://github.com/shauryapande/csConceptFlashcards" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Source Code</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal" data-category="python">
+            <div class="project-top">
+              <span class="project-type">Algorithms • Python</span>
+              <a href="https://github.com/shauryapande/PythonBeginner" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="PythonBeginner on GitHub">
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Python Beginner Foundations</h3>
+            <p>
+              A structured collection of foundational Python scripts and math/logic utilities covering Fibonacci
+              sequences, prime verification, factorials, LCM, factor extraction, quadratic equations, and reusable library modules.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Algorithms</li>
+              <li>Modular Functions</li>
+            </ul>
+            <div class="project-actions">
+              <a href="https://github.com/shauryapande/PythonBeginner" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Explore Repo ↗</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-type">Portfolio • Web</span>
+              <a href="https://github.com/shauryapande/shauryapande.github.io" target="_blank" rel="noopener noreferrer" class="repo-link" aria-label="Portfolio repository on GitHub">
+                GitHub ↗
+              </a>
+            </div>
+            <h3>Personal Developer Portfolio</h3>
+            <p>
+              Zero-dependency static website crafted with semantic HTML, custom CSS design tokens, light/dark
+              mode persistence, and an embedded interactive flashcard demo — deployed for GitHub Pages.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>Vanilla JS</li>
+            </ul>
+            <div class="project-actions">
+              <a href="#top" class="btn btn-sm btn-ghost">You're Viewing It</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Lab: Live Web Port of CS Concept Flashcards -->
+    <section id="flashcard-lab" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">04 / Interactive Sandbox</span>
+          <h2 class="section-title">CS Concept Flashcards — Web Preview</h2>
+          <p class="section-desc">
+            A browser-ready version of my Python Tkinter app (<a href="https://github.com/shauryapande/csConceptFlashcards" target="_blank" rel="noopener noreferrer"><code>csConceptFlashcards</code></a>) using the exact same 10-card Java &amp; Python deck and Slate Dark palette. Use the buttons or arrow keys + spacebar.
+          </p>
+        </div>
+
+        <div class="flashcard-shell card reveal">
+          <div class="flashcard-topbar">
+            <span id="fc-category" class="fc-category">JAVA - ARRAYS (ICSE CLASS 10)</span>
+            <span id="fc-counter" class="fc-counter">Card 1 of 10</span>
+          </div>
+
+          <div id="fc-stage" class="fc-stage" tabindex="0" role="region" aria-live="polite" aria-label="Flashcard content">
+            <span id="fc-mode-pill" class="fc-mode-pill">Question</span>
+            <pre id="fc-content" class="fc-content"></pre>
+          </div>
+
+          <div class="fc-controls">
+            <button id="fc-prev" type="button" class="btn btn-secondary">◀ Prev</button>
+            <button id="fc-toggle" type="button" class="btn btn-primary fc-toggle-btn">Show Answer</button>
+            <button id="fc-next" type="button" class="btn btn-secondary">Next ▶</button>
+          </div>
+
+          <p class="fc-hint">Keyboard: <kbd>←</kbd> Previous • <kbd>Space</kbd> Flip • <kbd>→</kbd> Next</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card contact-card reveal">
+          <div class="contact-copy">
+            <span class="section-eyebrow">05 / Connect</span>
+            <h2 class="section-title">Let's build something together</h2>
+            <p>
+              I'm open to collaborating on student projects, hackathons, open-source beginner issues, and learning opportunities in software &amp; AI.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a href="mailto:shauryapandey267@gmail.com" class="btn btn-primary">
+              <span>shauryapandey267@gmail.com</span>
+            </a>
+            <button type="button" class="btn btn-secondary copy-email-btn" data-email="shauryapandey267@gmail.com">
+              <span>Copy Email Address</span>
+            </button>
+            <a href="https://github.com/shauryapande" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              <span>github.com/shauryapande ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Shaurya Pande • Bharati Vidyapeeth, Pune</p>
+      <p class="footer-note">Built with static HTML, CSS &amp; JS • <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
