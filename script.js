@@ -214,7 +214,7 @@
     });
   });
 
-  // 7. Scroll Reveal
+  // 7. Scroll Reveal (with safety fallback so sections never stay hidden on mobile)
   const revealNodes = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
     const observer = new IntersectionObserver(
@@ -226,9 +226,14 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.02, rootMargin: "0px 0px 80px 0px" }
     );
     revealNodes.forEach((el) => observer.observe(el));
+
+    // Safety net in case a mobile browser delays IntersectionObserver callbacks
+    setTimeout(() => {
+      revealNodes.forEach((el) => el.classList.add("is-visible"));
+    }, 900);
   } else {
     revealNodes.forEach((el) => el.classList.add("is-visible"));
   }

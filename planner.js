@@ -57,6 +57,10 @@
     goals: "shaurya_planner_goals_v1"
   };
 
+  function cloneData(val) {
+    return JSON.parse(JSON.stringify(val));
+  }
+
   function readJSON(key, fallback) {
     try {
       const raw = localStorage.getItem(key);
@@ -335,7 +339,7 @@
 
   let todos = readJSON(STORAGE_KEYS.todos, null);
   if (!Array.isArray(todos)) {
-    todos = structuredClone(STARTER_TODOS);
+    todos = cloneData(STARTER_TODOS);
     writeJSON(STORAGE_KEYS.todos, todos);
   }
 
@@ -484,7 +488,7 @@
     const existingIds = new Set(todos.map((t) => t.id));
     STARTER_TODOS.forEach((starter) => {
       if (!existingIds.has(starter.id)) {
-        todos.push(structuredClone(starter));
+        todos.push(cloneData(starter));
       }
     });
     writeJSON(STORAGE_KEYS.todos, todos);
@@ -687,7 +691,7 @@
 
   let goalsData = readJSON(STORAGE_KEYS.goals, null);
   if (!Array.isArray(goalsData)) {
-    goalsData = structuredClone(DEFAULT_GOALS);
+    goalsData = cloneData(DEFAULT_GOALS);
     writeJSON(STORAGE_KEYS.goals, goalsData);
   }
 
@@ -777,7 +781,7 @@
   }
 
   document.getElementById("reset-goals-btn")?.addEventListener("click", () => {
-    goalsData = structuredClone(DEFAULT_GOALS);
+    goalsData = cloneData(DEFAULT_GOALS);
     writeJSON(STORAGE_KEYS.goals, goalsData);
     renderGoals();
     updateKPIs();

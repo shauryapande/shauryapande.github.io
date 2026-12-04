@@ -194,8 +194,14 @@ kbd {
   z-index: 100;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
+  background: rgba(11, 17, 32, 0.92);
   background: color-mix(in srgb, var(--bg) 80%, transparent);
   border-bottom: 1px solid var(--border);
+}
+
+html[data-theme="light"] .site-header {
+  background: rgba(248, 250, 252, 0.92);
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
 }
 
 .header-inner {
@@ -1463,6 +1469,17 @@ html[data-theme="light"] .filter-btn.active {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+.hero-grid > *,
+.about-grid > *,
+.skills-grid > *,
+.projects-grid > *,
+.kpi-grid > *,
+.routine-grid > *,
+.sprint-grid > *,
+.goals-grid > * {
+  min-width: 0;
+}
+
 @media (max-width: 960px) {
   .hero-grid,
   .about-grid,
@@ -1472,7 +1489,7 @@ html[data-theme="light"] .filter-btn.active {
   .routine-grid,
   .sprint-grid,
   .goals-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero {
@@ -1489,16 +1506,49 @@ html[data-theme="light"] .filter-btn.active {
     display: inline-flex;
   }
 
-  .section {
-    padding-block: 3.2rem;
+  .section,
+  .planner-section {
+    padding-block: 2.6rem;
   }
 
   .fc-controls {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .contact-card {
     padding: 1.5rem;
+  }
+
+  .todo-form-main input,
+  .todo-form-meta select,
+  .todo-form-meta input,
+  .cat-select,
+  .goal-add-form input,
+  .goal-add-form select,
+  .routine-note {
+    font-size: 16px;
+  }
+
+  .todo-form-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .todo-form-meta button[type="submit"] {
+    grid-column: 1 / -1;
+    min-height: 44px;
+  }
+
+  .goal-add-form input,
+  .goal-add-form select,
+  .goal-add-form button,
+  .cat-select {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
